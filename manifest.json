@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Hero Mode Timer",
+  "version": "1.0",
+  "description": "Opens a Hero Mode timer tab for productivity.",
+  "action": {
+    "default_title": "Start Hero Mode"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["tabs", "storage", "declarativeNetRequest", "webNavigation"],
+  "host_permissions": ["<all_urls>"],
+  "options_page": "options.html"
+}

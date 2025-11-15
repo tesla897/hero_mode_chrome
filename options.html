@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Mode Settings</title>
+    <style>
+        body { font-family: sans-serif; max-width: 440px; margin: 3rem auto; background: #222; color: #eee; padding: 2rem; border-radius: 10px; }
+        label, textarea, button { width: 100%; display: block; margin-bottom: 1rem; }
+        textarea { height: 100px; }
+        button {
+            background: #1e90ff; color: white; font-size: 1.1rem;
+            border: none; border-radius: 5px; padding: 0.75rem 0;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h2>Blocked Websites</h2>
+    <label for="blocked">Enter websites to block (comma or newline separated, supports wildcards. E.g., *youtube.com):</label>
+    <textarea id="blocked" placeholder="e.g., youtube.com, *facebook.com"></textarea>
+    <button id="save">Save</button>
+    <div id="msg"></div>
+    <script src="options.js"></script>
+</body>
+</html>
